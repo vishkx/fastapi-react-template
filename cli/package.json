@@ -1,0 +1,47 @@
+{
+  "name": "create-fastapi-react-template",
+  "version": "0.0.0",
+  "description": "Create an AI chat app with FastAPI, React, streaming answers, SQLite, shadcn/ui, Tailwind CSS 4 and TypeScript",
+  "type": "module",
+  "bin": {
+    "create-fastapi-react-template": "cli.js"
+  },
+  "files": [
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "fastapi",
+    "python",
+    "react",
+    "ai",
+    "chat",
+    "llm",
+    "openai",
+    "ollama",
+    "streaming",
+    "sqlite",
+    "sqlmodel",
+    "vite",
+    "typescript",
+    "tailwindcss",
+    "shadcn-ui",
+    "uv",
+    "bun",
+    "starter-template",
+    "template"
+  ],
+  "author": "vishkx (https://github.com/vishkx)",
+  "license": "MIT",
+  "homepage": "https://github.com/vishkx/fastapi-react-template#readme",
+  "bugs": {
+    "url": "https://github.com/vishkx/fastapi-react-template/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vishkx/fastapi-react-template.git",
+    "directory": "cli"
+  }
+}

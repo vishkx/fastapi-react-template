@@ -1,0 +1,30 @@
+{
+  "name": "fastapi-react-template",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "packageManager": "bun@1.5.0",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "bun run --parallel dev:backend dev:frontend",
+    "dev:backend": "uv run --directory backend fastapi dev",
+    "dev:frontend": "bun run --cwd frontend dev",
+    "build": "bun run --cwd frontend build",
+    "start": "uv run --directory backend fastapi run --host 127.0.0.1",
+    "test": "bun run test:backend && bun run test:frontend",
+    "test:backend": "uv run --directory backend pytest",
+    "test:frontend": "bun run --cwd frontend test",
+    "lint": "eslint . --max-warnings 0 && uv run --directory backend ruff check",
+    "format": "prettier --write . && uv run --directory backend ruff format"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "typescript-eslint": "^8.77.0"
+  }
+}

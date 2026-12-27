@@ -1,0 +1,19 @@
+node_modules
+frontend/dist
+
+# Python
+.venv
+__pycache__
+.pytest_cache
+.ruff_cache
+
+# Saved chats
+*.db
+
+# Settings and secrets
+.env
+.env.*
+!.env.example
+
+.DS_Store
+*.log
